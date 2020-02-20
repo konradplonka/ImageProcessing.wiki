@@ -10,3 +10,6 @@ changing the contrast, linear filtration and non-linear filtration).
 
 ## Histogram equalization
 ![Histogram equalization](https://github.com/konradplonka/ImageProcessing/blob/updates/results/histogram_equalization.jpg)
+
+## Contrast
+![Contrast](https://github.com/konradplonka/ImageProcessing/blob/updates/results/contrast.jpg)
