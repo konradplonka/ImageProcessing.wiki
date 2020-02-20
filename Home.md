@@ -6,3 +6,7 @@ changing the contrast, linear filtration and non-linear filtration).
 
 # Results
 ## Histogram extension
+![Histogram extension](https://github.com/konradplonka/ImageProcessing/blob/updates/results/histogram_equalization.jpg)
+
+## Histogram equalization
+![Histogram equalization](https://github.com/konradplonka/ImageProcessing/blob/updates/results/histogram_equalization.jpg)
