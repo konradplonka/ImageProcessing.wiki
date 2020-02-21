@@ -13,3 +13,6 @@ changing the contrast, linear filtration and non-linear filtration).
 
 ## Contrast
 ![Contrast](https://github.com/konradplonka/ImageProcessing/blob/updates/results/contrast.jpg)
+
+## Linear filtration
+![Linear filtration](https://github.com/konradplonka/ImageProcessing/blob/updates/results/linear_filtration.jpg)
